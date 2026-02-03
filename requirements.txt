@@ -1,0 +1,20 @@
+# Core dependencies
+python-dotenv>=1.0.0          # Environment variable management
+openai>=1.0.0                 # OpenAI API client (embeddings + GPT)
+pinecone-client>=3.0.0        # Pinecone vector database client
+tiktoken>=0.5.0               # Token counting for chunking
+
+# Audio processing
+sounddevice>=0.4.0            # Audio I/O
+soundfile>=0.12.0             # Audio file reading/writing
+numpy>=1.24.0                 # Numerical operations
+pyaudio>=0.2.13               # Audio I/O for Porcupine
+
+# Speech recognition
+faster-whisper>=0.10.0        # Speech-to-text (Whisper)
+
+# Wake word detection
+pvporcupine>=3.0.0            # Picovoice Porcupine wake word engine
+
+# Text-to-speech
+edge-tts>=6.1.0               # Microsoft Edge TTS

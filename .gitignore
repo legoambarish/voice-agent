@@ -1,0 +1,40 @@
+# Environment variables (NEVER commit these!)
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Audio files (temporary recordings)
+*.wav
+question.wav
+
+# Whisper model cache
+*.bin
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Porcupine wake word files (may contain license info)
+# *.ppn
+
+# Data files (may contain sensitive information)
+data/*.txt
+data/*.json
+
+# Logs
+*.log
