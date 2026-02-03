@@ -109,7 +109,7 @@ SPEAKER_NAME = "Speakers"  # Your speaker name
 Run `python audio_devices.py` to list available devices.
 
 ### System Prompt
-Customize the AI's personality in `answer.py`:
+Customize the AI's personality in `answer.py` or `.env file `:
 ```python
 SYSTEM_PROMPT = """Your custom system prompt here..."""
 ```
